@@ -1,0 +1,6 @@
+order_id,email,order_date,amount,status
+1001,ana@example.com,2026-12-01,250.00,open
+1002,ben@example.com,2026-12-02,99.50,shipped
+1002,cara@example.com,2026-12-02,10.00,open
+1003,not-an-email,2026-13-01,-5,open
+,dev@example.com,,40.00,lost

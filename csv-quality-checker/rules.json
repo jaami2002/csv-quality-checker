@@ -1,0 +1,7 @@
+{
+  "order_id": [{"type": "required"}, {"type": "unique"}],
+  "email": [{"type": "pattern", "regex": "[^@\\s]+@[^@\\s]+\\.[a-z]+"}],
+  "order_date": [{"type": "required"}, {"type": "date"}],
+  "amount": [{"type": "number", "min": 0}],
+  "status": [{"type": "allowed", "values": ["open", "shipped", "cancelled"]}]
+}
